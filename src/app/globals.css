@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* ====== SITE COLORS (from Figma) — change them here ====== */
+@theme {
+  --color-lilac-light: #F0E4FF;  /* light purple */
+  --color-brown: #3A312F;        /* dark brown */
+  --color-lavender: #B8A1D4;     /* pale lavender */
+
+  --font-sans: var(--font-josefin), sans-serif;
+  --font-heading: var(--font-josefin), sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #ffffff;
+  color: var(--color-brown);
+  font-family: var(--font-sans);
+  font-size: 16px;
+}
+
+/* Soft dotted background used behind the timeline */
+.timeline-dots {
+  background-image: radial-gradient(rgba(184, 161, 212, 0.55) 1.5px, transparent 1.5px);
+  background-size: 22px 22px;
+}
+
+/* Gentle fade-in when the page first loads (hero) */
+@keyframes hero-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+#home > div { animation: hero-in 0.8s ease-out both; }
+
+/* Respect visitors who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  #home > div { animation: none; }
+}

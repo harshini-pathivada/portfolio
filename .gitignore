@@ -1,0 +1,8 @@
+node_modules
+.next
+.DS_Store
+# big originals stay on your computer only (the site uses the resized copies in public/)
+images/
+design/
+.Rhistory
+public/video/
