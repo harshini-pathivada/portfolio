@@ -51,7 +51,7 @@ export const timeline = [
   },
   {
     year: "2024",
-    photo: { src: "/images/portfolio-image3.jpg", alt: "Polaroid portrait of Harshini Pathivada smiling, seated in wide-leg jeans" },
+    photo: { src: "/images/portfolio-image4.jpg", alt: "Polaroid portrait of Harshini Pathivada in a green floral dress with mountains behind her" },
     entries: ["HP Tech Ventures Corporate VC & Business Analytics Externship"],
   },
 ];
