@@ -47,8 +47,26 @@ export const timeline = [
 ];
 
 export const work = {
-  heading: "my latest brand work",
+  heading: "my latest work",
   projects: [
+    {
+      id: "depop",
+      layout: "demo", // button only: the playable demo lives at /depop
+      // DRAFT COPY: written from the demo itself. Edit freely.
+      title: "Depop Clickable Prototype Ideas",
+      subtitle: "Personal project",
+      // Shown only at the bottom of the full card, not on the cover.
+      footnote: "Independent concept, not affiliated with Depop",
+      goal: "Friends already send each other screenshots of listings and ask “should I?” in the group chat. I designed two Depop features that make that conversation part of the app, and built them as tappable prototypes inside a Depop-style phone.",
+      approach: [
+        "Closet board: a host starts a Closet, friends join by link, and everyone adds listings and reacts on one shared board, with the group’s favorite surfaced.",
+        "Fit check: friends vote privately on up to three looks, the result is revealed together, and it turns into a shareable card.",
+        "Built both as working demos with scripted friends, using a dark UI that matches the Depop app.",
+      ],
+      images: [{ src: "/images/depop-cover.jpg", alt: "The Depop feature ideas demo: a dark Depop-style home feed with Closet and Fit check stickers" }],
+      button: { label: "Try the demo ↗", url: "/depop/", sameTab: true },
+      results: [],
+    },
     {
       id: "muse",
       layout: "slideshow", // "slideshow" = arrows, "grid" = 2x2 screenshots
