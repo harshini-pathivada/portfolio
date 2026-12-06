@@ -79,6 +79,7 @@ export default function ProjectCard({ project }) {
           </ul>
         </div>
       )}
+      {project.footnote && <p className="mt-10 text-center text-sm italic opacity-80">{project.footnote}</p>}
     </article>
   );
 }
