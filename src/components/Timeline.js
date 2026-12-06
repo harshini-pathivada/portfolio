@@ -59,13 +59,36 @@ export default function Timeline() {
                   activeYear === row.year ? "opacity-100" : "opacity-25 scale-[0.97]"
                 }`}
               >
-                <h2 className="font-heading text-6xl font-bold leading-none md:text-8xl">{row.year}</h2>
-                <div className="mt-6 rounded-3xl bg-white/90 p-6 shadow-lg shadow-brown/10 md:mt-8 md:p-8">
-                  <ul className="list-disc space-y-2 pl-5 text-base leading-snug md:text-lg">
-                    {row.entries.map((entry) => (
-                      <li key={entry}>{withLinks(entry)}</li>
-                    ))}
-                  </ul>
+                <div className="md:flex md:items-center md:gap-12">
+                  <div className="min-w-0 flex-1">
+                    <div className="flex items-end justify-between gap-4">
+                      <h2 className="font-heading text-6xl font-bold leading-none md:text-8xl">{row.year}</h2>
+                      {/* Phones: small Polaroid beside the year */}
+                      <img
+                        src={row.photo.src}
+                        alt=""
+                        aria-hidden="true"
+                        loading="lazy"
+                        style={{ transform: `rotate(${row.photo.tilt}deg)` }}
+                        className="w-[34%] max-w-[150px] shrink-0 rounded-[2px] shadow-xl shadow-brown/25 md:hidden"
+                      />
+                    </div>
+                    <div className="mt-6 rounded-3xl bg-white/90 p-6 shadow-lg shadow-brown/10 md:mt-8 md:p-8">
+                      <ul className="list-disc space-y-2 pl-5 text-base leading-snug md:text-lg">
+                        {row.entries.map((entry) => (
+                          <li key={entry}>{withLinks(entry)}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  </div>
+                  {/* Desktop: larger tilted Polaroid on the right */}
+                  <img
+                    src={row.photo.src}
+                    alt={row.photo.alt}
+                    loading="lazy"
+                    style={{ transform: `rotate(${row.photo.tilt}deg)` }}
+                    className="hidden w-[280px] shrink-0 rounded-[2px] shadow-2xl shadow-brown/30 md:block lg:w-[320px]"
+                  />
                 </div>
               </div>
             </div>
