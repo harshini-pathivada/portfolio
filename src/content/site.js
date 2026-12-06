@@ -47,7 +47,7 @@ export const timeline = [
 ];
 
 export const work = {
-  heading: "my latest brand work",
+  heading: "my latest work",
   projects: [
     {
       id: "depop",
