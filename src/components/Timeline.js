@@ -69,8 +69,7 @@ export default function Timeline() {
                         alt=""
                         aria-hidden="true"
                         loading="lazy"
-                        style={{ transform: `rotate(${row.photo.tilt}deg)` }}
-                        className="w-[34%] max-w-[150px] shrink-0 rounded-[2px] shadow-xl shadow-brown/25 md:hidden"
+                        className="w-[28%] max-w-[120px] shrink-0 rounded-[2px] shadow-xl shadow-brown/25 md:hidden"
                       />
                     </div>
                     <div className="mt-6 rounded-3xl bg-white/90 p-6 shadow-lg shadow-brown/10 md:mt-8 md:p-8">
@@ -81,13 +80,12 @@ export default function Timeline() {
                       </ul>
                     </div>
                   </div>
-                  {/* Desktop: larger tilted Polaroid on the right */}
+                  {/* Desktop: larger Polaroid on the right */}
                   <img
                     src={row.photo.src}
                     alt={row.photo.alt}
                     loading="lazy"
-                    style={{ transform: `rotate(${row.photo.tilt}deg)` }}
-                    className="hidden w-[280px] shrink-0 rounded-[2px] shadow-2xl shadow-brown/30 md:block lg:w-[320px]"
+                    className="hidden w-[210px] shrink-0 rounded-[2px] shadow-2xl shadow-brown/30 md:block lg:w-[240px]"
                   />
                 </div>
               </div>

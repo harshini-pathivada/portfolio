@@ -32,7 +32,7 @@ export const timelineLinks = {
 export const timeline = [
   {
     year: "2026",
-    photo: { src: "/images/portfolio-image1.jpg", alt: "Polaroid portrait of Harshini Pathivada against a purple gradient", tilt: 3 },
+    photo: { src: "/images/portfolio-image1.jpg", alt: "Polaroid portrait of Harshini Pathivada against a purple gradient" },
     entries: [
       "Global Sourcing & Procurement, IT Category Management Co-op at TJX Companies",
       "VP of WeBrand (Women’s Interdisciplinary Society on Entrepreneurship)",
@@ -41,7 +41,7 @@ export const timeline = [
   },
   {
     year: "2025",
-    photo: { src: "/images/portfolio-image2.jpg", alt: "Polaroid portrait of Harshini Pathivada in a red velvet dress on a stool", tilt: -3 },
+    photo: { src: "/images/portfolio-image2.jpg", alt: "Polaroid portrait of Harshini Pathivada in a red velvet dress on a stool" },
     entries: [
       "Data Analyst Co-op at D’Amore McKim School of Business",
       "Entrepreneur Intern at Wolomi, a maternal health platform",
@@ -51,7 +51,7 @@ export const timeline = [
   },
   {
     year: "2024",
-    photo: { src: "/images/portfolio-image3.jpg", alt: "Polaroid portrait of Harshini Pathivada smiling, seated in wide-leg jeans", tilt: 2 },
+    photo: { src: "/images/portfolio-image3.jpg", alt: "Polaroid portrait of Harshini Pathivada smiling, seated in wide-leg jeans" },
     entries: ["HP Tech Ventures Corporate VC & Business Analytics Externship"],
   },
 ];
