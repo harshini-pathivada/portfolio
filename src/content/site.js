@@ -26,7 +26,7 @@ export const hero = {
 export const timelineLinks = {
   Wolomi: "https://wolomi.com/",
   Tactus: "https://www.tactusmusic.com/",
-  Women’s Interdisciplinary Society on Entrepreneurship: "https://www.northeasternwise.com/",
+  "Women’s Interdisciplinary Society on Entrepreneurship": "https://www.northeasternwise.com/",
 };
 
 export const timeline = [
