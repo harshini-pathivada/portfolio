@@ -3,7 +3,7 @@ import Reveal from "./Reveal";
 
 export default function Contact() {
   return (
-    <section id="contact" className="scroll-mt-14 bg-white px-5 py-16 md:px-16 md:py-24">
+    <section id="contact" className="scroll-mt-14 bg-lilac-light px-5 py-16 md:px-16 md:py-24">
       <Reveal>
       <div className="mx-auto flex max-w-[1100px] items-center justify-between gap-6 md:gap-12">
       <div className="min-w-0">

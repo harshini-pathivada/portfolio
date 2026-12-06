@@ -30,7 +30,7 @@ export default function ProjectPreview({ project }) {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="group flex h-full w-full flex-col overflow-hidden rounded-[1.5rem] bg-brown text-left text-lilac-light transition duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-brown/40 focus-visible:-translate-y-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-lavender"
+        className="group flex h-full w-full flex-col overflow-hidden rounded-xl bg-brown text-left md:rounded-[1.5rem] text-lilac-light transition duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-brown/40 focus-visible:-translate-y-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-lavender"
       >
         <div className={`aspect-square w-full overflow-hidden ${cover.fit === "contain" ? "flex items-center bg-white" : "bg-black/30"}`}>
           <img
@@ -40,10 +40,10 @@ export default function ProjectPreview({ project }) {
             className={`w-full transition-transform duration-500 group-hover:scale-105 ${cover.fit === "contain" ? "" : "h-full object-cover"}`}
           />
         </div>
-        <div className="flex flex-1 flex-col p-5">
-          <h3 className="font-heading text-lg font-bold leading-tight text-white md:text-xl">{project.title}</h3>
-          <p className="mt-2 italic">{project.subtitle}</p>
-          <span className="mt-auto pt-5 font-bold text-lavender">{work.labels.open}</span>
+        <div className="flex flex-1 flex-col p-2 md:p-5">
+          <h3 className="font-heading text-[11px] font-bold leading-tight text-white sm:text-sm md:text-xl">{project.title}</h3>
+          <p className="mt-1 hidden italic sm:block md:mt-2">{project.subtitle}</p>
+          <span className="mt-auto pt-2 text-[10px] font-bold text-lavender sm:text-sm md:pt-5 md:text-base">{work.labels.open}</span>
         </div>
       </button>
 
