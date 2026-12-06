@@ -22,6 +22,12 @@ export const hero = {
   imageAlt: "Portrait of Harshini Pathivada",
 };
 
+// Words in the timeline that become links. Add a line here to link another word.
+export const timelineLinks = {
+  Wolomi: "https://wolomi.com/",
+  Tactus: "https://www.tactusmusic.com/",
+};
+
 export const timeline = [
   {
     year: "2026",

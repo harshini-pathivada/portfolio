@@ -1,6 +1,26 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { timeline } from "@/content/site";
+import { timeline, timelineLinks } from "@/content/site";
+
+// Turns the words listed in timelineLinks into links that open in a new tab.
+function withLinks(text) {
+  const words = Object.keys(timelineLinks);
+  return text.split(new RegExp(`(${words.join("|")})`)).map((part, i) =>
+    timelineLinks[part] ? (
+      <a
+        key={i}
+        href={timelineLinks[part]}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="font-bold text-[#8c6fb3] underline underline-offset-4 hover:text-brown"
+      >
+        {part}
+      </a>
+    ) : (
+      part
+    )
+  );
+}
 
 // Scroll-driven timeline: each year is "sticky" (pinned near the top while you scroll).
 // The year currently in view is bright; the others dim, so it changes as you scroll.
@@ -43,7 +63,7 @@ export default function Timeline() {
                 <div className="mt-6 rounded-3xl bg-white/90 p-6 shadow-lg shadow-brown/10 md:mt-8 md:p-8">
                   <ul className="list-disc space-y-2 pl-5 text-base leading-snug md:text-lg">
                     {row.entries.map((entry) => (
-                      <li key={entry}>{entry}</li>
+                      <li key={entry}>{withLinks(entry)}</li>
                     ))}
                   </ul>
                 </div>
