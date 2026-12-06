@@ -26,13 +26,14 @@ export const hero = {
 export const timelineLinks = {
   Wolomi: "https://wolomi.com/",
   Tactus: "https://www.tactusmusic.com/",
+  Women’s Interdisciplinary Society on Entrepreneurship: "https://www.northeasternwise.com/",
 };
 
 export const timeline = [
   {
     year: "2026",
     entries: [
-      "IT Category Management Co-op, Global Sourcing & Procurement at TJX Companies",
+      "Global Sourcing & Procurement, IT Category Management Co-op at TJX Companies",
       "VP of WeBrand (Women’s Interdisciplinary Society on Entrepreneurship)",
       "Brand Manager for Treble on Huntington",
     ],
