@@ -60,8 +60,7 @@ export default function ProjectCard({ project }) {
           <div className="mt-8 text-center">
             <a
               href={project.button.url}
-              target="_blank"
-              rel="noopener noreferrer"
+              {...(project.button.sameTab ? {} : { target: "_blank", rel: "noopener noreferrer" })}
               className="inline-block rounded-full bg-lavender px-8 py-3 font-bold text-brown transition-colors hover:bg-lilac-light"
             >
               {project.button.label}
